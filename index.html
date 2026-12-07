@@ -86,43 +86,26 @@
     
     <div class="three-columns">
       <div><label>Bill:</label><input type="number" name="bill" required></div>
-      <div><label>Order:</label><input type="number" name="order" required></div>
-      <div><label>Advance:</label><input type="number" name="advance" required></div>
-    </div>
-    <div class="three-columns">
       <div><label>Return:</label><input type="number" name="returnCount" required></div>
       <div><label>Repair:</label><input type="number" name="repair" required></div>
-      <div><label>NPC:</label><input type="number" name="npc" required></div>
     </div>
     <div class="three-columns">
+      <div><label>NPC:</label><input type="number" name="npc" required></div>
       <div><label>Cancelled Orders:</label><input type="number" name="cancelledOrders" required></div>
       <div><label>NPC Calls:</label><input type="number" name="npcCalls" required></div>
-      <div><label>NPC Visit Store:</label><input type="number" name="npcVisitStore" required></div>
     </div>
     <div class="three-columns">
+      <div><label>NPC Visit Store:</label><input type="number" name="npcVisitStore" required></div>
       <div><label>Google Review:</label><input type="number" name="googleReview" required></div>
       <div><label>No. of Reference:</label><input type="number" name="referenceCount" required></div>
-      <div><label>Reference Calls:</label><input type="number" name="referenceCalls" required></div>
     </div>
     <div class="three-columns">
+      <div><label>Reference Calls:</label><input type="number" name="referenceCalls" required></div>
       <div><label>Reference Visit:</label><input type="number" name="referenceVisit" required></div>
       <div><label>Birthday's (Count):</label><input type="number" name="birthdayCount" required></div>
+    </div>
+    <div class="three-columns">
       <div><label>Anniversary's (Count):</label><input type="number" name="anniversaryCount" required></div>
-    </div>
-    <div class="three-columns">
-      <div><label>Schemes (Count):</label><input type="number" name="schemesCount" required></div>
-      <div><label>Schemes (Value):</label><input type="number" name="schemesValue" required></div>
-      <div><label>Sales Return (Count):</label><input type="number" name="salesReturnCount" required></div>
-    </div>
-    <div class="three-columns">
-      <div><label>Sales Return (Value):</label><input type="number" name="salesReturnValue" required></div>
-      <div>
-        <label>Help First:</label>
-        <select name="helpFirst" required>
-          <option value="">Select Option</option><option value="Positive">Positive</option><option value="Negative">Negative</option>
-        </select>
-      </div>
-      <div><label>Help First Remarks:</label><input type="text" name="helpFirstRemarks" required></div>
     </div>
     <button type="submit" id="reviewBtn" style="margin-top: 15px;">Review & Verify Data</button>
   </form>
@@ -318,8 +301,6 @@
       staffName: "Staff Name",
       totalWalkIn: "Total Walk-in",
       bill: "Bill",
-      order: "Order",
-      advance: "Advance",
       returnCount: "Return",
       repair: "Repair",
       npc: "NPC",
@@ -331,13 +312,7 @@
       referenceCalls: "Reference Calls",
       referenceVisit: "Reference Visit",
       birthdayCount: "Birthday's (Count)",
-      anniversaryCount: "Anniversary's (Count)",
-      schemesCount: "Schemes (Count)",
-      schemesValue: "Schemes (Value)",
-      salesReturnCount: "Sales Return (Count)",
-      salesReturnValue: "Sales Return (Value)",
-      helpFirst: "Help First",
-      helpFirstRemarks: "Help First Remarks"
+      anniversaryCount: "Anniversary's (Count)"
     };
 
     // Build the table rows based on what the user typed
